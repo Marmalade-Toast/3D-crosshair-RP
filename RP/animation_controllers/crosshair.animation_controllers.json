@@ -1,0 +1,16 @@
+{
+    "format_version" : "1.10.0",
+    "animation_controllers" : {
+        "controller.animation.crosshair" : {
+            "initial_state" : "enabled",
+            "states" : {
+                "enabled" : {
+                    "animations": [
+                        "crosshair_animation"
+                    ],
+                    "transitions" : []
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "format_version" : "26.0",
+    "animations" : {
+        "animation.crosshair" : {
+            "loop" : true,
+            "bones": {
+                "crosshair_pre_transform": {
+                    "rotation" : [
+                        0,
+                        180,
+                        90
+                    ]
+                },
+                "crosshair": {
+                    "rotation" : [
+                        "180-t.yaw",
+                        "-t.pch",
+                        "query.is_in_ui?{t.pch=query.camera_rotation(0);t.yaw=-query.camera_rotation(1);t.doll_active_updater=math.random(0, 100);}; return 0;"
+                    ],
+                    "scale": [1.25, 1.25, 1.25]
+                },
+                "crosshair_static": {
+                    "scale": [0.4, 0.4, 0.4]
+                }
+            }
+        }
+    }
+}

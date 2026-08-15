@@ -1,0 +1,44 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:geometry": [
+        {
+            "description": {
+                "identifier": "geometry.crosshair",
+                "texture_width": 4,
+                "texture_height": 4
+            },
+            "bones": [
+                {
+                    "name": "crosshair_pre_transform",
+                    "pivot": [ 0.0, 27.5, 16.0 ],
+                    "cubes": []
+                },
+                {
+                    "name": "crosshair",
+                    "parent": "crosshair_pre_transform",
+                    "pivot": [ 0.0, 27.5, 16.0 ],
+                    "cubes": [
+                        {
+                            "origin": [ 0, 27.5, 16.0 ],
+                            "size": [ 1.0, 1.0, 1.0 ],
+                            "uv": [ 0, 0 ],
+                            "rotation": [0, 0, 0]
+                        }
+                    ]
+                },
+                {
+                    "name": "crosshair_static",
+                    "pivot": [ 0.0, 27.5, 16.0 ],
+                    "cubes": [
+                        {
+                            "origin": [ -0.5, 27.0, 16.0 ],
+                            "size": [ 1.0, 1.0, 1.0 ],
+                            "uv": [ 0, 1 ],
+                            "rotation": [0, 0, 0]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

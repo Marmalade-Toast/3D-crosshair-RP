@@ -1,0 +1,20 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+        "controller.render.player.crosshair": {
+            "materials": [
+                { "crosshair": "Material.crosshair" }
+            ],
+            "geometry": "geometry.crosshair",
+            "textures": [
+                "texture.crosshair"
+            ],
+            "part_visibility": [
+                { "crosshair": "variable.is_first_person?{v.doll_active = t.doll_active_updater - (v.last??0); v.last = t.doll_active_updater;}; return variable.is_first_person && v.doll_active;" },
+                { "crosshair_static": "variable.is_first_person && !v.doll_active" }
+            ],
+            "ignore_lighting": true,
+            "light_color_multiplier": "1000"
+        }
+    }
+}
