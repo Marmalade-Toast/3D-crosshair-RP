@@ -4,17 +4,17 @@
         "authors": ["Marmalade"]
     },
     "header": {
-        "name": "3D Crosshair v1.0.1",
+        "name": "3D Crosshair v1.0.2",
         "description": "Adds a 3D crosshair that indicates the direction of the X, Y and Z axes, like the one in Java Edition's debug UI. Will only render if you are flying in creative mode, sprinting or crouching. By Marmalade.",
         "uuid": "b221c85e-1034-409c-a22a-f3bf9c8e13da",
-        "version": [1, 0, 1],
+        "version": [1, 0, 2],
         "min_engine_version": [1, 20, 70]
     },
     "modules": [
         {
             "type": "resources",
             "uuid": "63bf2770-3218-4a06-ba4f-86b5d09406e8",
-            "version": [1, 0, 1]
+            "version": [1, 0, 2]
         }
     ]
 }
