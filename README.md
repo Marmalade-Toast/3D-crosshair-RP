@@ -1,4 +1,4 @@
-# 3D-crosshair-RP
+# 3D crosshair RP
 Adds a 3D crosshair to *Minecraft: Bedrock Edition*. The crosshair displays the directions of the positive X, Y and Z axes.
 
 <img width="201" height="159" alt="image" src="https://github.com/user-attachments/assets/cc5f091e-0b69-40ea-a079-b5ad030e9fbe" />
