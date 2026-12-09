@@ -10,30 +10,19 @@
             "bones": [
                 {
                     "name": "crosshair_pre_transform",
-                    "pivot": [ 0.0, 27.5, 16.0 ],
+                    "parent": "body",
+                    "pivot": [ 0, 0, 0 ],
                     "cubes": []
                 },
                 {
                     "name": "crosshair",
                     "parent": "crosshair_pre_transform",
-                    "pivot": [ 0.0, 27.5, 16.0 ],
+                    "pivot": [ 0, 0, 0 ],
                     "cubes": [
                         {
-                            "origin": [ 0, 27.5, 16.0 ],
+                            "origin": [ 0, 0, 0 ],
                             "size": [ 1.0, 1.0, 1.0 ],
                             "uv": [ 0, 0 ],
-                            "rotation": [0, 0, 0]
-                        }
-                    ]
-                },
-                {
-                    "name": "crosshair_static",
-                    "pivot": [ 0.0, 27.5, 16.0 ],
-                    "cubes": [
-                        {
-                            "origin": [ -0.5, 27.0, 16.0 ],
-                            "size": [ 1.0, 1.0, 1.0 ],
-                            "uv": [ 0, 1 ],
                             "rotation": [0, 0, 0]
                         }
                     ]

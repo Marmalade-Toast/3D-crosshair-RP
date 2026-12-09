@@ -10,11 +10,8 @@
                 "texture.crosshair"
             ],
             "part_visibility": [
-                { "crosshair": "variable.is_first_person?{v.doll_active = (t.doll_active_updater ?? 0) - (v.last ?? 0); v.last = (t.doll_active_updater ?? 0);}; return variable.is_first_person && v.doll_active;" },
-                { "crosshair_static": "variable.is_first_person && !v.doll_active" }
-            ],
-            "ignore_lighting": true,
-            "light_color_multiplier": "1000"
+                { "crosshair": "v.is_paperdoll && !q.is_in_ui" }
+            ]
         }
     }
 }
