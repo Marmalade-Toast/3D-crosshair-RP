@@ -3,9 +3,9 @@
         "type": "custom",
         "renderer": "paper_doll_renderer",
         "anchor_from": "center",
-        "anchor_to": "center",
-        "offset": [ 0, 552 ],
-        "size": [300, 300]
+        "anchor_to": "bottom",
+        "offset": [ 0, 721 ],
+        "size": [1, 1]
     },
     "root_panel": {
         "modifications": [
